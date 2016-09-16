@@ -3,6 +3,7 @@ Welcome to the EventAdapter wiki!
 This is my first (of hopefully many) projects on gitHub. So I need to learn a bit about how things work here.
 
 The following is the milestones for this project:
+
 1. Update the readme
 2. 100% unit test coverage and easy access to the library part of the project
 3. Minimize memory imprint when updating the dataset. Currently, I'm not happy with the amount of shuffling of arrays happening. This is perfectly fine for small datasets, but larger would cause problems.
